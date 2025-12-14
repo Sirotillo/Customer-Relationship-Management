@@ -1,7 +1,6 @@
 import {
   Sidebar,
   SidebarContent,
-  SidebarFooter,
   SidebarHeader,
 } from "@/components/ui/sidebar";
 import { links } from "./layout-data";
@@ -15,8 +14,7 @@ import { Link, NavLink } from "react-router-dom";
 
 export function AppSidebar({ role }: { role: "admin" | "teacher" }) {
   return (
-    <Sidebar className="border-r border-sidebar-border bg-sidebar/95 backdrop-blur-xl supports-[backdrop-filter]:bg-sidebar/80">
-      {/* Header */}
+    <Sidebar className="border-r border-sidebar-border bg-sidebar/95 backdrop-blur-xl supports-backdrop-filter:bg-sidebar/80">
       <SidebarHeader className="border-b border-sidebar-border px-6 py-6">
         <Link to={`/app/${role}`} className="flex items-center gap-2">
           <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-sidebar-primary">
